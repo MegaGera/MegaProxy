@@ -28,6 +28,8 @@ All the *MegaProxy* code is in [`megaproxy.conf`](megaproxy.conf)
 
 Already running in production in [https://megagera.com](https://megagera.com).
 
+Public hosts include `megagera.com`, `megaauth.megagera.com`, `megagoal.megagera.com`, `megamedia.megagera.com`, `megalog.megagera.com`, `megadocu.megagera.com`, `otto.megagera.com`, `onze.megagera.com`, `megaagile.megagera.com`, and `megaagent.megagera.com`. On `megaagent.megagera.com`, `/` is gated with MegaAuth `/validate/megaagent`; `/chats` and `/me` go to `megaagent_server`, which validates the session itself.
+
 Only the API Servers of *MegaGoal* and *MegaMedia* are not validated by *MegaAuth* in *MegaProxy* because they handle the validation of permissions by their owns.
 
 ## Part of Mega
